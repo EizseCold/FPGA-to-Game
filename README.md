@@ -27,15 +27,17 @@ TO-DO
 ### Roadmap 
 TO-DO
 ### Repository Layout
+```
 .\
 ├── README.md\
 ├── LICENSE\
-├── docs\
+├── docs/\
 ├── hdl/\
 ├── tools/\
 ├── software/\
 ├── sim/\                  
 └── fpga/\                
+```
 ### Getting Started
 TO-DO
 ### Video Series
