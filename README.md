@@ -28,15 +28,15 @@ TO-DO
 TO-DO
 ### Repository Layout
 ```
-.\
-├── README.md\
-├── LICENSE\
-├── docs/\
-├── hdl/\
-├── tools/\
-├── software/\
-├── sim/\                  
-└── fpga/\                
+.
+├── README.md
+├── LICENSE
+├── docs/
+├── hdl/
+├── tools/
+├── software/
+├── sim/              
+└── fpga/                
 ```
 ### Getting Started
 TO-DO
