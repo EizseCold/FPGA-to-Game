@@ -1,6 +1,6 @@
 
 # FPGA to Game
-This project is a “from-scratch” video game, but what really is scratch? Not something easy like godot or unity, but it isn't modifying the position of quarks in a space either (if you could count that as the lowest level) but something in the middle. This aims to set this term scratch at the logic gate level or more specifically modifying the hardware architecture to create an ISA for a CPU then using that ISA to make any tool I can think of to make a game. This game is projected to be at the game boy level of complexity so around the NAND2Tetris guide that this is loosely based on but with more freedom.
+This project is a “from-scratch” video game, but what really is scratch? Not something easy like godot or unity, but it isn't modifying the position of quarks in a space either (if you could count that as the lowest level) but something in the middle. This aims to set this term "scratch" at the logic gate level, or more specifically, designing the hardware architecture to create an ISA for the hardware, a CPU, then using that ISA to make any tool I can think of to then finally make a game. This game is projected to be at the game boy level of complexity, or around the NAND2Tetris guide that this is loosely based on but with more freedom.
 
 Video series: YouTube playlist (coming soon)
 
